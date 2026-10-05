@@ -13,7 +13,7 @@ html {
     scroll-behavior: smooth;
 }
 
-a{
+a {
     text-decoration: none;
 }
 
@@ -33,7 +33,7 @@ section {
     padding: 15px 0px;
     left: 0;
     box-sizing: border-box;
-   
+
 }
 
 .logo {
@@ -383,7 +383,7 @@ section {
     background: white;
     border-radius: 14px;
     padding: 15px;
-    height: 470px;
+    height: 460px;
 }
 
 
@@ -476,7 +476,7 @@ section {
 .about {
     width: 100%;
     float: left;
-        margin-bottom: 40px;    
+    margin-bottom: 40px;
 
 }
 
@@ -685,7 +685,7 @@ section {
 
 .experience-section {
     width: 100%;
-        padding: 70px 50px;
+    padding: 70px 50px;
     background: #F4F0FA;
 }
 
@@ -1426,6 +1426,11 @@ section {
     transition: color 0.2s ease;
 }
 
+.absectioon {
+    padding: 40px 60px;
+    background: #723ec314;
+}
+
 .contact-details a:hover {
     color: #5c2ca4;
 }
@@ -1526,7 +1531,7 @@ section {
     }
 
     .contact-info {
-        max-width: 850px;
+        width: 100%;
     }
 
     .contact-info>h2 {
@@ -1590,8 +1595,63 @@ section {
 
 @media (max-width: 767px) {
 
+    .contact-label {
+        margin-left: 40px;
+    }
+
+
+    .contact-info>h2 {
+        font-size: 38px;
+        margin-left: 40px;
+    }
+
+
+    .contact-intro {
+        font-size: 14px;
+        max-width: 360px;
+        margin-left: 40px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .project-textbox {
+        height: 400px;
+    }
+
+    .projectimgbox {
+        height: 165px;
+    }
+
     .bannerprojectbtn {
         display: none;
+    }
+
+    .banner-text p {
+        max-width: 340px;
+    }
+
+    .contact-section {
+        padding: 0;
+    }
+
+    .contact-info {
+        width: 100%;
+    }
+
+    .aboutimg-box {
+        margin-bottom: 250px;
+        position: static;
     }
 
 
@@ -1621,7 +1681,7 @@ section {
     }
 
     .skills-had {
-        padding: 15px 0px;
+        padding: 15px 20px;
     }
 
 
@@ -1692,6 +1752,19 @@ section {
     .proimgtext button {
         font-size: 13px;
         padding: 4px 20px;
+        margin-top: 20px;
+    }
+    
+    .whatbig-box {
+        padding: 0px 0px;
+    }
+
+    .absectioon {
+        padding: 40px 30px;
+    }
+
+    .project-bigbox {
+        padding: 0px 0px;
     }
 
     .abb-text {
@@ -1713,12 +1786,11 @@ section {
     }
 
     .image-bgbox {
-        margin-bottom: 372px;
-        width: 410px;
+        display: none;
     }
 
     .aboutimg-box img {
-        width: 393px;
+        width: 100%;
     }
 
     .about-box {
@@ -1755,7 +1827,7 @@ section {
     .creative-bigbox {
         top: 325px;
         left: 0;
-        width: 70%;
+        width: 100%;
     }
 
     .skills-had h2 {
@@ -1804,13 +1876,7 @@ section {
     }
 
 
-    .contact-info>h2 {
-        font-size: 38px;
-    }
 
-    .contact-intro {
-        font-size: 14px;
-    }
 
 
     .contact-info-card {
