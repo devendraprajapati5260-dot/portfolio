@@ -33,7 +33,7 @@ section {
     padding: 15px 0px;
     left: 0;
     box-sizing: border-box;
-    transition: all 0.3s ease;
+   
 }
 
 .logo {
@@ -248,6 +248,7 @@ section {
 .whatbig-box {
     width: 100%;
     float: left;
+    padding: 0px 30px;
 }
 
 .what-box {
@@ -264,9 +265,11 @@ section {
     border: 1px solid lightgray;
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 10px;
     padding: 20px;
     align-items: center;
+    height: 170px;
+    justify-content: center;
 }
 
 .what-icon {
@@ -339,6 +342,7 @@ section {
     flex-direction: column;
     align-items: start;
     gap: 25px;
+    padding: 0 40px;
 }
 
 .project-had h2 {
@@ -352,6 +356,7 @@ section {
     width: 100%;
     float: left;
     margin-top: 30px;
+    padding: 0px 25px;
 }
 
 .project-box {
@@ -378,6 +383,7 @@ section {
     background: white;
     border-radius: 14px;
     padding: 15px;
+    height: 470px;
 }
 
 
@@ -430,6 +436,7 @@ section {
     margin: 0;
     word-spacing: 2px;
     margin-bottom: 10px;
+    height: 55px;
 }
 
 .proimgtext button {
@@ -469,6 +476,7 @@ section {
 .about {
     width: 100%;
     float: left;
+        margin-bottom: 40px;    
 
 }
 
@@ -601,7 +609,7 @@ section {
 .skills-had {
     width: 100%;
     float: left;
-    padding: 0px 10px;
+    padding: 0px 50px;
     margin-bottom: 20px;
 }
 
@@ -677,7 +685,7 @@ section {
 
 .experience-section {
     width: 100%;
-    padding: 50px 3%;
+        padding: 70px 50px;
     background: #F4F0FA;
 }
 
@@ -687,7 +695,7 @@ section {
 ========================================= */
 
 .section-heading {
-    max-width: 750px;
+    width: 100%;
     text-align: left;
     margin-bottom: 30px;
 }
@@ -727,13 +735,10 @@ section {
 ========================================= */
 
 .journey-grid {
-    max-width: 1450px;
-
+    width: 100%;
     margin: auto;
-
     display: grid;
     grid-template-columns: 1fr 1fr;
-
     gap: 30px;
 }
 
@@ -995,19 +1000,17 @@ section {
 
 .contact-section {
     width: 100%;
-    padding: 55px 4%;
     background: #ffffff;
+    padding: 70px 50px;
 }
 
 .contact-container {
-    max-width: 1450px;
     margin: 0 auto;
-
     display: grid;
     grid-template-columns: 1.45fr 1fr;
-    gap: 62px;
-
+    gap: 40px;
     align-items: start;
+    width: 100%;
 }
 
 
@@ -1324,7 +1327,7 @@ section {
 
     gap: 24px;
 
-    min-height: 170px;
+    min-height: 158px;
 
     padding: 30px 32px;
 
@@ -1435,7 +1438,7 @@ section {
     position: fixed;
     top: 0;
     z-index: 9999;
-    padding: 15px;
+    padding: 15px 40px;
     background: #ffffffa8;
     backdrop-filter: blur(3px);
     box-shadow: 0px -2px 35px 10px #000000a3;
